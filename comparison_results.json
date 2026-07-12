@@ -1,0 +1,29 @@
+[
+  {
+    "Model": "Custom_CNN",
+    "Accuracy": 0.5698,
+    "Precision": 0.5972,
+    "Recall": 0.5698,
+    "F1-score": 0.5724,
+    "Latency (ms/img)": 16.5391,
+    "Size (MB)": 61.8715
+  },
+  {
+    "Model": "MobileNetV2",
+    "Accuracy": 0.7674,
+    "Precision": 0.8205,
+    "Recall": 0.7674,
+    "F1-score": 0.7611,
+    "Latency (ms/img)": 43.6665,
+    "Size (MB)": 11.0662
+  },
+  {
+    "Model": "EfficientNetB0",
+    "Accuracy": 0.314,
+    "Precision": 0.0986,
+    "Recall": 0.314,
+    "F1-score": 0.15,
+    "Latency (ms/img)": 23.2588,
+    "Size (MB)": 18.1469
+  }
+]
